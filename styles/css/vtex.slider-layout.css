@@ -1,0 +1,140 @@
+.sliderLayoutContainer {
+  justify-content: center;
+}
+
+/* OVERRIDE SIMPLES PARA NOVA SHELF */
+.sliderLayoutContainer--nova-shelf {
+  justify-content: flex-start !important;
+}
+
+.sliderLayoutContainer--carousel {
+  background-color: #3d1130;
+  min-height: 450px;
+}
+
+.sliderTrackContainer {
+  max-width: 100%;
+}
+
+.paginationDotsContainer {
+  margin-top: .5rem;
+  margin-bottom: .5rem;
+}
+
+.layoutContainer--shelf {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  max-width: 96rem;
+  min-height: 550px;
+}
+
+.slide--shelf {
+  margin-bottom: 25px;
+  padding-left: .5rem;
+  padding-right: .5rem;
+  min-height: 550px;
+}
+
+/* Oculta as setas em todos os carrosséis de produtos da loja */
+.slideLeftArrow,
+.slideRightArrow {
+  display: none !important;
+}
+
+/* Estilos para nova shelf com espaçamento simples */
+.sliderLayoutContainer--nova-shelf {
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  margin-bottom: 150px !important;
+  overflow: visible !important;
+  position: relative !important;
+  height: auto !important;
+}
+
+.sliderTrackContainer--nova-shelf {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+  height: auto !important;
+}
+
+.sliderTrack--nova-shelf {
+  overflow: visible !important;
+  gap: 2px !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  position: relative !important;
+}
+
+.sliderFrame--nova-shelf {
+  overflow: visible !important;
+  height: auto !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+}
+
+.slide--nova-shelf {
+  width: calc(25% - 1.5px) !important; /* 25% menos o gap distribuído */
+  height: auto !important;
+  max-width: none !important;
+  min-width: 250px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  position: relative !important;
+  display: block !important;
+  flex: 1 1 auto !important;
+}
+
+.slide--nova-shelf:last-child {
+  margin-right: 0 !important;
+}
+
+/* === OVERRIDE ESPECÍFICO PARA LAYOUT FLEXÍVEL === */
+.sliderLayoutContainer--nova-shelf .slide--nova-shelf {
+  width: calc(25% - 1.5px) !important; /* 25% menos gap distribuído */
+  min-width: 250px !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  position: relative !important;
+  flex: 1 1 auto !important;
+}
+
+.sliderLayoutContainer--nova-shelf .slide--nova-shelf:not(:last-child) {
+  margin-right: 2px !important;
+}
+
+/* Container principal da nova shelf */
+.vtex-slider-layout-0-x-sliderLayoutContainer--nova-shelf {
+  margin-bottom: 150px !important;
+  padding: 0 !important;
+  position: relative !important;
+  overflow: visible !important;
+}
+
+/* Aplicar também no container flex geral */
+.vtex-flex-layout-0-x-flexRowContent--nova-shelf-container {
+  margin-bottom: 150px !important;
+  padding: 0 !important;
+  position: relative !important;
+}
+
+/* Garantir que a nova shelf não sobreponha outros elementos */
+.sliderLayoutContainer--nova-shelf,
+.vtex-slider-layout-0-x-sliderLayoutContainer--nova-shelf,
+.vtex-flex-layout-0-x-flexRowContent--nova-shelf-container {
+  clear: both !important;
+}

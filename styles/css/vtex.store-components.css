@@ -1,0 +1,185 @@
+.notificationBarContainer {
+  background-color: #e6f1e6;
+  color: #03034e;
+  font-weight: 700;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.infoCardContainer--info-card-home {
+  max-width: 1520px;
+  margin: 0 auto;
+  background-color: #e6f1e6;
+  padding: 0px;
+}
+
+.newsletter {
+  background-color: #03054e;
+  max-width: 1528px;
+  margin: 0 auto;
+}
+
+.newsletter .container {
+  padding: 60px 10px;
+}
+
+.label {
+  color: #fff;
+  font-size: 26px;
+}
+
+.inputGroup {
+  padding-bottom: 4px;
+  display: flex;
+  color: #fff;
+}
+
+.inputGroup .vtex-styleguide-9-x-hideDecorators {
+  background-color: transparent;
+  color: #fff;
+  border: none;
+}
+
+.inputGroup .vtex-styleguide-9-x-hideDecorators::placeholder {
+  color: #fff;
+  font-size: 16px;
+}
+
+.inputGroup .vtex-button {
+  background-color: transparent;
+  color: #fff;
+  border: none;
+  margin-right: -24px;
+}
+
+.buttonContainer {
+  padding-top: 0px;
+}
+
+.imageElement--storePrint {
+  max-height: 300px;
+  margin-bottom: 20px;
+}
+
+.skuSelectorContainer {
+  margin: 1rem 0;
+}
+
+@media only screen and (min-width: 640px) {
+  .newsletter .container {
+    padding: 140px;
+  }
+  .label {
+     font-size: 40px;
+  }
+  .infoCardContainer--info-card-home .infoCardTextContainer {
+    width: 30%;
+  }
+  .infoCardContainer--info-card-home .infoCardImageContainer {
+    width: 70%;
+  }
+  .imageElement--storePrint {
+    margin-bottom: 0px;
+    max-height: 600px;
+  }
+}
+
+.productImagesContainer--quickview .carouselContainer {
+  justify-content: flex-start;
+}
+
+.productImagesContainer--quickview .productImageTag {
+  object-fit: cover !important;
+}
+
+.productImagesContainer--quickview .carouselGaleryThumbs {
+  display: none;
+}
+
+.productImagesContainer--quickview .carouselGaleryCursor {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.productNameContainer {
+  color: #3f3f40;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.image {
+  image-rendering: -webkit-optimize-contrast;
+}
+
+.vtex-slider-layout-0-x-caretLeft,
+.vtex-slider-layout-0-x-caretRight {
+  display: none;
+}
+
+/* Estilos específicos para páginas de busca */
+.productBrandName--summaryListDesktop {
+  text-decoration: none;
+  font-weight: 500;
+  color: #0067C7;
+  font-size: .875rem;
+}
+
+.productBrandName--summaryListMobile {
+  text-decoration: none;
+  color: #0067C7;
+  font-size: .875rem;
+}
+
+/* Estilos para Site Editor - Product Images */
+.productImagesContainer--main-product-images {
+  border: 2px dashed transparent;
+  transition: border-color 0.3s ease;
+}
+
+.productImagesContainer--main-product-images:hover {
+  border-color: #0067C7;
+}
+
+.productImagesContainer--main-product-images::before {
+  content: "📷 Imagens do Produto - Editável no Site Editor";
+  position: absolute;
+  top: -25px;
+  left: 0;
+  background: #0067C7;
+  color: white;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+.productImagesContainer--main-product-images:hover::before {
+  opacity: 1;
+}
+
+/* Estilos para Product Name editável */
+.productNameContainer {
+  position: relative;
+}
+
+.productNameContainer::before {
+  content: "✏️ Nome do Produto - Editável";
+  position: absolute;
+  top: -20px;
+  left: 0;
+  background: #28a745;
+  color: white;
+  padding: 2px 6px;
+  font-size: 10px;
+  border-radius: 3px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+.productNameContainer:hover::before {
+  opacity: 1;
+}

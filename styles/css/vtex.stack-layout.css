@@ -1,0 +1,41 @@
+.stackItem--product {
+  width: 100%;
+  min-height: 257px
+}
+
+.stackItem--quickview {
+  right: 0;
+  top: 0;
+  left: auto;
+}
+
+/* Stack layout para posicionar tag NEW sobre a imagem */
+.vtex-stack-layout-0-x-stackContainer--prodsum {
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  min-width: 250px !important;
+  overflow: visible !important;
+  z-index: 1 !important;
+}
+
+.vtex-stack-layout-0-x-stackItem--prodsum {
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+.stackContainer--prodsum {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  min-width: 250px !important;
+  overflow: visible !important;
+}
+
+.stackItem--prodsum {
+  width: 100% !important;
+  height: auto !important;
+}

@@ -1,0 +1,46 @@
+/* ===== GRID LIMPA - IMAGENS CENTRALIZADAS ===== */
+
+/* Container para nova shelf - centraliza imagens de 504×810px */
+.vtex-slider-layout-0-x-slide--nova-shelf .vtex-product-summary-2-x-imageContainer {
+  width: 504px !important;
+  position: relative !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  overflow: hidden !important;
+}
+
+.vtex-slider-layout-0-x-slide--nova-shelf .vtex-stack-layout-0-x-stackContainer {
+  width: 504px !important;
+  position: relative !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  overflow: hidden !important;
+}
+
+/* Centralizando imagens específicas do slider */
+.vtex-slider-layout-0-x-slide--nova-shelf .vtex-product-summary-2-x-imageNormal,
+.vtex-slider-layout-0-x-slide--nova-shelf .vtex-product-summary-2-x-imageHover,
+.vtex-slider-layout-0-x-slide--nova-shelf .vtex-store-image-0-x-imageElement {
+  display: block !important;
+  margin: 0 auto !important;
+  max-width: 504px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+/* Sistema de hover mantido */
+.vtex-slider-layout-0-x-slide--nova-shelf .vtex-product-summary-2-x-imageHover {
+  opacity: 0 !important;
+  transition: opacity 0.3s ease !important;
+}
+
+.vtex-slider-layout-0-x-slide--nova-shelf .vtex-product-summary-2-x-imageContainer:hover .vtex-product-summary-2-x-imageHover {
+  opacity: 1 !important;
+}

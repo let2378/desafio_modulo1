@@ -1,0 +1,103 @@
+{
+  "store.product": {
+    "component": "store.product",
+    "composition": "children",
+    "allowed": "*",
+    "required": []
+  },
+  "product-images": {
+    "component": "ProductImages",
+    "composition": "children",
+    "allowed": "*",
+    "required": [],
+    "properties": {
+      "aspectRatio": {
+        "type": "object",
+        "properties": {
+          "desktop": {
+            "type": "string",
+            "title": "Proporção Desktop",
+            "description": "Proporção da imagem no desktop (ex: auto, 16:9, 4:3)"
+          },
+          "phone": {
+            "type": "string", 
+            "title": "Proporção Mobile",
+            "description": "Proporção da imagem no mobile (ex: 16:9, 4:3, 1:1)"
+          }
+        }
+      },
+      "displayThumbnailsArrows": {
+        "type": "boolean",
+        "title": "Exibir setas nas miniaturas",
+        "description": "Mostrar ou ocultar as setas de navegação nas miniaturas"
+      },
+      "thumbnailsOrientation": {
+        "type": "string",
+        "title": "Orientação das miniaturas",
+        "enum": ["vertical", "horizontal"],
+        "enumNames": ["Vertical", "Horizontal"],
+        "description": "Define se as miniaturas aparecem na vertical ou horizontal"
+      },
+      "zoomMode": {
+        "type": "string",
+        "title": "Modo de zoom",
+        "enum": ["in-place", "in-page", "disabled"],
+        "enumNames": ["No local", "Na página", "Desabilitado"],
+        "description": "Como o zoom das imagens funciona"
+      }
+    }
+  },
+  "product-description": {
+    "component": "ProductDescription", 
+    "composition": "children",
+    "allowed": "*",
+    "required": [],
+    "properties": {
+      "collapseContent": {
+        "type": "boolean",
+        "title": "Colapsar conteúdo",
+        "description": "Se verdadeiro, a descrição aparece colapsada inicialmente"
+      },
+      "showTitle": {
+        "type": "boolean", 
+        "title": "Mostrar título",
+        "description": "Exibir ou ocultar o título da descrição"
+      },
+      "title": {
+        "type": "string",
+        "title": "Título customizado",
+        "description": "Título personalizado para a seção de descrição"
+      }
+    }
+  },
+  "vtex.store-components:product-name": {
+    "component": "ProductName",
+    "composition": "children", 
+    "allowed": "*",
+    "required": [],
+    "properties": {
+      "showSku": {
+        "type": "boolean",
+        "title": "Mostrar SKU",
+        "description": "Exibir o código SKU junto com o nome"
+      },
+      "showProductReference": {
+        "type": "boolean",
+        "title": "Mostrar referência",
+        "description": "Exibir a referência do produto"
+      },
+      "showBrandName": {
+        "type": "boolean",
+        "title": "Mostrar marca",
+        "description": "Exibir o nome da marca"
+      },
+      "tag": {
+        "type": "string",
+        "title": "Tag HTML",
+        "enum": ["h1", "h2", "h3", "h4", "h5", "h6", "span", "div"],
+        "enumNames": ["H1", "H2", "H3", "H4", "H5", "H6", "Span", "Div"],
+        "description": "Tag HTML para o nome do produto"
+      }
+    }
+  }
+}

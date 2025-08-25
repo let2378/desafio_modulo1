@@ -1,0 +1,56 @@
+/* Estilos básicos de preço */
+.listPrice {
+  color: #727273;
+  margin-bottom: .25rem;
+  font-size: 1rem;
+}
+
+.sellingPrice {
+  color: #3f3f40;
+  font-size: 1.25rem;
+}
+
+.sellingPriceValue {
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.installments {
+  color: #727273;
+  margin-bottom: 1rem;
+}
+
+.savings {
+  font-weight: 500;
+  color: #79B03A;
+}
+
+/* Preço da nova shelf - alinhamento simples */
+.sellingPriceContainer--nova-shelf,
+.vtex-product-selling-price-1-x-sellingPriceContainer--nova-shelf,
+.vtex-flex-layout-0-x-flexRow--product-info .vtex-product-selling-price-1-x-sellingPriceContainer--nova-shelf {
+  font-family: "Swiss 721", serif !important;
+  font-size: 13px !important;
+  font-weight: normal !important;
+  color: #000 !important;
+  text-align: right !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: flex-end !important;
+}
+
+.sellingPrice--nova-shelf,
+.vtex-product-selling-price-1-x-sellingPrice--nova-shelf,
+.vtex-product-selling-price-1-x-sellingPriceValue--nova-shelf {
+  font-family: "Swiss 721", serif !important;
+  font-size: 13px !important;
+  font-weight: normal !important;
+  color: #000 !important;
+}
+
+/* Esconder elementos desnecessários */
+.listPriceContainer--nova-shelf,
+.savingsContainer--nova-shelf,
+.installmentContainer--nova-shelf {
+  display: none !important;
+}

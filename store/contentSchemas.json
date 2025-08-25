@@ -1,0 +1,46 @@
+{
+  "definitions": {
+    "EditableText": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "title": "Texto",
+          "description": "Conteúdo do texto em markdown"
+        },
+        "textAlignment": {
+          "type": "string",
+          "title": "Alinhamento",
+          "enum": ["LEFT", "CENTER", "RIGHT"],
+          "enumNames": ["Esquerda", "Centro", "Direita"],
+          "default": "LEFT"
+        },
+        "textPosition": {
+          "type": "string", 
+          "title": "Posição",
+          "enum": ["LEFT", "CENTER", "RIGHT"],
+          "enumNames": ["Esquerda", "Centro", "Direita"],
+          "default": "LEFT"
+        },
+        "textColor": {
+          "type": "string",
+          "title": "Cor do texto",
+          "description": "Cor em hexadecimal ou nome da cor"
+        },
+        "font": {
+          "type": "string",
+          "title": "Fonte",
+          "description": "Nome da fonte a ser utilizada"
+        }
+      }
+    }
+  },
+  "rich-text#specifications": {
+    "$ref": "#/definitions/EditableText",
+    "title": "Título das Especificações"
+  },
+  "rich-text": {
+    "$ref": "#/definitions/EditableText", 
+    "title": "Texto Rico"
+  }
+}

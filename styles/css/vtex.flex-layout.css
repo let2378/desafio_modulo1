@@ -1,0 +1,321 @@
+.flexRowContent--menu-link,
+.flexRowContent--main-header {
+  padding: 0 0.5rem;
+}
+
+/* Estilos para layout da nova shelf */
+.flexRow--nova-shelf-container {
+  height: 800px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  margin-bottom: 150px !important;
+  padding: 0 !important;
+}
+
+/* Força o container do produto a ocupar toda a altura disponível */
+.flexRow--nova-shelf-container .vtex-product-summary-2-x-container--nova-shelf {
+  height: 800px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.flexRow--product-info {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  margin-top: 8px !important;
+  padding: 0 !important;
+  gap: 10px !important;
+  width: 100% !important;
+  position: relative !important;
+}
+
+/* Estilos para componentes diretos no flex-layout */
+.flexRow--product-info .vtex-product-summary-2-x-nameContainer--nova-shelf,
+.flexRow--product-info .vtex-product-selling-price-1-x-sellingPriceContainer--nova-shelf {
+  font-family: "Swiss 721", serif !important;
+  font-size: 13px !important;
+  font-weight: normal !important;
+  color: #000 !important;
+  line-height: 1.2 !important;
+}
+
+.flexRow--product-info .vtex-product-summary-2-x-nameContainer--nova-shelf {
+  flex-grow: 1 !important;
+  text-align: left !important;
+  max-width: 60% !important;
+}
+
+.flexRow--product-info .vtex-product-selling-price-1-x-sellingPriceContainer--nova-shelf {
+  flex-shrink: 0 !important;
+  text-align: right !important;
+  position: static !important;
+  margin-left: auto !important;
+  min-width: 35% !important;
+  font-family: "Swiss 721", serif !important;
+  font-size: 13px !important;
+  font-weight: normal !important;
+  color: #000 !important;
+  line-height: 1.2 !important;
+}
+
+@media screen and (min-width: 40em) {
+  .flexRowContent--menu-link,
+  .flexRowContent--main-header {
+    padding: 0 1rem;
+  }
+}
+
+@media screen and (min-width: 80rem) {
+  .flexRowContent--menu-link,
+  .flexRowContent--main-header {
+    padding: 0 0.25rem;
+  }
+}
+
+.flexRowContent--menu-link {
+  background-color: #010108;
+  color: #fff;
+}
+
+.flexRowContent--main-header {
+  background-color: #f0f0f0;
+}
+
+.flexRowContent--main-header-mobile {
+  align-items: center;
+  padding: 0.625rem 0.5rem;
+  background-color: #f0f0f0;
+}
+
+.flexRowContent--menu-link .vtex-menu-2-x-styledLink {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.flexRowContent--main-header .vtex-menu-2-x-styledLink {
+  color: #727273;
+  font-size: 14px;
+}
+
+.flexRow--deals {
+  background-color: #0F3E99;
+  padding: 14px 0px;
+}
+
+.flexRow--deals .stretchChildrenWidth {
+  align-items: center;
+}
+
+.flexRow--deals .flexCol {
+  align-items: center;
+  margin-bottom: 5px;
+  padding-top: 5px;
+}
+
+.flexCol--filterCol {
+  max-width: 500px;
+  min-width: 230px;
+}
+
+.flexCol--productCountCol {
+  align-items: flex-start;
+}
+
+.flexCol--orderByCol {
+  align-items: flex-end;
+}
+
+.flexCol--orderByMobileCol {
+  width: 42%;
+}
+
+.flexCol--filterMobileCol {
+  width: 38%;
+}
+
+.flexRow--quickviewMainRow {
+  display: flex;
+  max-height: 100%;
+}
+
+.flexColChild--quickviewDetails:first-child {
+  overflow-y: auto;
+  height: 66% !important;
+  overflow-x: hidden;
+}
+
+.flexColChild--quickviewDetails:last-child {
+  height: 34% !important;
+}
+
+.flexRow--addToCartRow {
+  padding-bottom: 1rem;
+}
+
+/* Estilos específicos para páginas de busca */
+.flexRow--orderByAndSwitcher {
+  padding-right: 1.5em;
+}
+
+.flexRowContent--savingsSummaryListDesktop {
+  justify-content: flex-start;
+}
+
+.flexCol--summaryRightListDesktop {
+  justify-content: space-around;
+}
+
+.flexRow--buyNowButton .vtex-button {
+  background: #eef3f7;
+  border-color:#eef3f7;
+  color: #0f3e99;
+}
+
+.flexRow--buyNowButton:hover .vtex-button {
+  background: #dbe9fd;
+  border-color:#dbe9fd;
+}
+
+.flexCol--productRating {
+  margin-bottom: 3rem;
+}
+
+.flexCol--summaryDetailsListMobile {
+  justify-content: space-between;
+}
+
+.flexCol--summaryUpDetailsListMobile {
+  margin-bottom: 0.25rem
+}
+
+/* Estilos específicos para páginas de contato */
+.flexRowContent--contact {
+  max-width: 700px;
+  margin: auto;
+}
+
+.flexRowContent--contact .vtex-input__label,
+.flexRowContent--contact .vtex-textarea__label {
+  font-size: 1rem;
+  color: #3f3f40;
+}
+
+.flexRowContent--contact .vtex-input,
+.flexRowContent--contact .vtex-textarea {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+/* Estilos específicos para páginas de FAQ */
+.flexRowContent--faq {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Estilos específicos para tabela de especificações do produto */
+.flexRow--productSpecificationGroup:not(:first-child) {
+  margin-top: 1.5rem;
+}
+
+.flexRow--productSpecificationGroupName {
+  background-color: #eaeaea;
+  padding: 0.5rem 1rem;
+}
+
+.flexCol--productSpecificationName {
+  padding: 1rem;
+}
+
+.flexCol--productSpecificationValue {
+  padding: 1rem 1rem 1rem 0;
+}
+
+.flexRow--productSpecification:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Estilos para Site Editor - Seções editáveis */
+.flexRow--product-description-row {
+  position: relative;
+  border: 2px dashed transparent;
+  transition: border-color 0.3s ease;
+}
+
+.flexRow--product-description-row:hover {
+  border-color: #ffc107;
+}
+
+.flexRow--product-description-row::before {
+  content: "📝 Descrição do Produto - Editável no Site Editor";
+  position: absolute;
+  top: -25px;
+  left: 0;
+  background: #ffc107;
+  color: #000;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+.flexRow--product-description-row:hover::before {
+  opacity: 1;
+}
+
+.flexRow--product-name-row {
+  position: relative;
+}
+
+.flexRow--product-name-row::before {
+  content: "🏷️ Nome do Produto - Editável";
+  position: absolute;
+  top: -20px;
+  left: 0;
+  background: #17a2b8;
+  color: white;
+  padding: 2px 6px;
+  font-size: 10px;
+  border-radius: 3px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+.flexRow--product-name-row:hover::before {
+  opacity: 1;
+}
+
+
+
+/* Container da imagem ocupa 800px de altura */
+.flexRow--nova-shelf-container .vtex-product-summary-2-x-imageContainer--nova-shelf {
+  height: 800px !important;
+  overflow: hidden !important;
+}
+
+/* Wrapper da imagem preenche todo o container */
+.flexRow--nova-shelf-container .vtex-product-summary-2-x-imageWrapper {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+/* Imagens preenchem todo o espaço disponível */
+.flexRow--nova-shelf-container .vtex-product-summary-2-x-imageNormal,
+.flexRow--nova-shelf-container .vtex-product-summary-2-x-imageHover,
+.flexRow--nova-shelf-container .vtex-store-image-0-x-imageElement {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+
+/* Descrição do produto fica nos 50px restantes */
+.flexRow--nova-shelf-container .vtex-product-summary-2-x-nameContainer--nova-shelf,
+.flexRow--nova-shelf-container .vtex-product-selling-price-1-x-sellingPriceContainer--nova-shelf {
+  height: 50px !important;
+  display: flex !important;
+  align-items: center !important;
+}
